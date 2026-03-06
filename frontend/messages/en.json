@@ -1,0 +1,254 @@
+{
+  "nav": {
+    "home": "Home",
+    "hotels": "Hotels",
+    "restaurants": "Restaurants",
+    "tours": "Tours",
+    "services": "Services",
+    "favorites": "Favorites",
+    "bookings": "My Bookings",
+    "admin": "Admin",
+    "profile": "Profile",
+    "logout": "Logout",
+    "login": "Login",
+    "register": "Sign Up",
+    "search": "Search",
+    "nearby": "Map"
+  },
+  "home": {
+    "hero": {
+      "title": "Discover Cua Lo Beach",
+      "subtitle": "Experience the best of Nghe An's coastal paradise",
+      "search": "Search hotels, restaurants, tours..."
+    },
+    "quickLinks": {
+      "hotels": "Hotels",
+      "hotelsDesc": "Find your perfect stay",
+      "restaurants": "Restaurants",
+      "restaurantsDesc": "Explore local cuisine",
+      "tours": "Tours",
+      "toursDesc": "Book amazing experiences",
+      "services": "Services",
+      "servicesDesc": "Rent bikes, cars & more"
+    },
+    "sections": {
+      "featuredHotels": "Featured Hotels",
+      "popularRestaurants": "Popular Restaurants",
+      "popularTours": "Popular Tours",
+      "availableServices": "Available Services",
+      "viewAll": "View All"
+    },
+    "cta": {
+      "title": "Ready to Explore?",
+      "subtitle": "Book your perfect Cua Lo experience today",
+      "button": "Start Planning"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Welcome Back",
+      "subtitle": "Login to your account",
+      "email": "Email",
+      "password": "Password",
+      "button": "Login",
+      "noAccount": "Don't have an account?",
+      "signUp": "Sign up"
+    },
+    "register": {
+      "title": "Create Account",
+      "subtitle": "Join Cua Lo Travel community",
+      "name": "Full Name",
+      "email": "Email",
+      "password": "Password",
+      "confirmPassword": "Confirm Password",
+      "button": "Sign Up",
+      "hasAccount": "Already have an account?",
+      "login": "Login"
+    }
+  },
+  "profile": {
+    "title": "My Profile",
+    "subtitle": "Manage your account information",
+    "avatar": "Profile Picture",
+    "changeAvatar": "Change Photo",
+    "uploadAvatar": "Upload Photo",
+    "uploading": "Uploading...",
+    "name": "Full Name",
+    "email": "Email",
+    "emailNote": "Email is used for login and cannot be changed",
+    "phone": "Phone Number",
+    "phonePlaceholder": "Enter your phone number",
+    "address": "Address",
+    "addressPlaceholder": "Enter your address",
+    "bio": "Bio",
+    "bioPlaceholder": "Write a short bio...",
+    "save": "Save Changes",
+    "saving": "Saving...",
+    "saveSuccess": "Profile updated successfully!",
+    "changePassword": "Change Password",
+    "currentPassword": "Current Password",
+    "newPassword": "New Password",
+    "confirmNewPassword": "Confirm New Password",
+    "passwordMismatch": "Passwords do not match",
+    "updatePassword": "Update Password",
+    "updatingPassword": "Updating...",
+    "passwordSuccess": "Password changed successfully!",
+    "memberSince": "Member since",
+    "loginRequired": "Please login to view your profile"
+  },
+  "hotels": {
+    "title": "Hotels in Cua Lo",
+    "filters": {
+      "title": "Filters",
+      "priceRange": "Price Range",
+      "rating": "Minimum Rating",
+      "distance": "Max Distance (km)",
+      "featured": "Featured Only",
+      "apply": "Apply Filters",
+      "clear": "Clear"
+    },
+    "perNight": "per night",
+    "fromBeach": "from beach",
+    "noResults": "No hotels found",
+    "tryAdjusting": "Try adjusting your filters"
+  },
+  "restaurants": {
+    "title": "Restaurants in Cua Lo",
+    "filters": {
+      "title": "Filters",
+      "cuisine": "Cuisine",
+      "all": "All",
+      "vietnamese": "Vietnamese",
+      "seafood": "Seafood",
+      "asian": "Asian",
+      "western": "Western",
+      "priceRange": "Price Range",
+      "rating": "Minimum Rating",
+      "popular": "Popular Only",
+      "apply": "Apply Filters",
+      "clear": "Clear"
+    },
+    "noResults": "No restaurants found",
+    "tryAdjusting": "Try adjusting your filters"
+  },
+  "tours": {
+    "title": "Tours & Activities",
+    "filters": {
+      "title": "Filters",
+      "type": "Tour Type",
+      "all": "All",
+      "beach": "Beach",
+      "cultural": "Cultural",
+      "adventure": "Adventure",
+      "nature": "Nature",
+      "priceRange": "Price Range",
+      "rating": "Minimum Rating",
+      "popular": "Popular Only",
+      "apply": "Apply Filters",
+      "clear": "Clear"
+    },
+    "duration": "Duration",
+    "groupSize": "Group Size",
+    "people": "people",
+    "noResults": "No tours found",
+    "tryAdjusting": "Try adjusting your filters"
+  },
+  "services": {
+    "title": "Rental Services",
+    "filters": {
+      "title": "Filters",
+      "type": "Service Type",
+      "all": "All",
+      "motorbike": "Motorbike",
+      "car": "Car",
+      "bicycle": "Bicycle",
+      "equipment": "Equipment",
+      "photographer": "Photographer",
+      "priceRange": "Price Range",
+      "available": "Available Only",
+      "apply": "Apply Filters",
+      "clear": "Clear"
+    },
+    "perDay": "per day",
+    "perHour": "per hour",
+    "available": "Available",
+    "unavailable": "Unavailable",
+    "noResults": "No services found",
+    "tryAdjusting": "Try adjusting your filters"
+  },
+  "bookings": {
+    "title": "My Bookings",
+    "empty": "You don't have any bookings yet",
+    "emptySub": "Start exploring and book your perfect experience!",
+    "status": {
+      "pending": "Pending",
+      "confirmed": "Confirmed",
+      "cancelled": "Cancelled",
+      "completed": "Completed"
+    },
+    "date": "Date",
+    "guests": "Guests",
+    "totalPrice": "Total Price"
+  },
+  "favorites": {
+    "title": "My Favorites",
+    "empty": "You haven't added any favorites yet",
+    "emptySub": "Start exploring and save your favorite places!",
+    "hotels": "Hotels",
+    "restaurants": "Restaurants",
+    "tours": "Tours",
+    "services": "Services"
+  },
+  "admin": {
+    "title": "Admin Dashboard",
+    "welcome": "Welcome back",
+    "stats": {
+      "users": "Total Users",
+      "hotels": "Total Hotels",
+      "restaurants": "Total Restaurants",
+      "tours": "Total Tours",
+      "services": "Total Services",
+      "bookings": "Total Bookings"
+    },
+    "quickActions": "Quick Actions",
+    "actions": {
+      "addHotel": "Add Hotel",
+      "addRestaurant": "Add Restaurant",
+      "addTour": "Add Tour",
+      "addService": "Add Service",
+      "manageBookings": "Manage Bookings",
+      "manageReviews": "Manage Reviews"
+    },
+    "note": "Note: Full admin CRUD operations will be implemented in a future update."
+  },
+  "footer": {
+    "description": "Your gateway to the beautiful beaches of Cua Lo, Nghe An. Discover the best hotels, restaurants, and activities for an unforgettable experience.",
+    "quickLinks": "Quick Links",
+    "support": "Support",
+    "contact": "Contact Us",
+    "contactInfo": {
+      "address": "Cua Lo Beach, Nghe An, Vietnam",
+      "phone": "+84 123 456 789",
+      "email": "info@cualotravel.com"
+    },
+    "follow": "Follow Us",
+    "rights": "All rights reserved."
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "backHome": "Back to Home",
+    "bookNow": "Book Now",
+    "learnMore": "Learn More",
+    "viewDetails": "View Details",
+    "featured": "Featured",
+    "popular": "Popular",
+    "search": "Search",
+    "clear": "Clear",
+    "apply": "Apply",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit"
+  }
+}

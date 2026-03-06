@@ -1,0 +1,254 @@
+{
+  "nav": {
+    "home": "Trang Chủ",
+    "hotels": "Khách Sạn",
+    "restaurants": "Nhà Hàng",
+    "tours": "Tour",
+    "services": "Dịch Vụ",
+    "favorites": "Yêu Thích",
+    "bookings": "Đặt Chỗ",
+    "admin": "Quản Trị",
+    "profile": "Hồ Sơ",
+    "logout": "Đăng Xuất",
+    "login": "Đăng Nhập",
+    "register": "Đăng Ký",
+    "search": "Tìm Kiếm",
+    "nearby": "Bản Đồ"
+  },
+  "home": {
+    "hero": {
+      "title": "Khám Phá Biển Cửa Lò",
+      "subtitle": "Trải nghiệm thiên đường biển đẹp nhất Nghệ An",
+      "search": "Tìm khách sạn, nhà hàng, tour..."
+    },
+    "quickLinks": {
+      "hotels": "Khách Sạn",
+      "hotelsDesc": "Tìm nơi lưu trú hoàn hảo",
+      "restaurants": "Nhà Hàng",
+      "restaurantsDesc": "Khám phá ẩm thực địa phương",
+      "tours": "Tour Du Lịch",
+      "toursDesc": "Đặt trải nghiệm tuyệt vời",
+      "services": "Dịch Vụ",
+      "servicesDesc": "Thuê xe máy, ô tô & nhiều hơn"
+    },
+    "sections": {
+      "featuredHotels": "Khách Sạn Nổi Bật",
+      "popularRestaurants": "Nhà Hàng Phổ Biến",
+      "popularTours": "Tour Phổ Biến",
+      "availableServices": "Dịch Vụ Có Sẵn",
+      "viewAll": "Xem Tất Cả"
+    },
+    "cta": {
+      "title": "Sẵn Sàng Khám Phá?",
+      "subtitle": "Đặt trải nghiệm Cửa Lò hoàn hảo ngay hôm nay",
+      "button": "Bắt Đầu Lên Kế Hoạch"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Chào Mừng Trở Lại",
+      "subtitle": "Đăng nhập vào tài khoản của bạn",
+      "email": "Email",
+      "password": "Mật Khẩu",
+      "button": "Đăng Nhập",
+      "noAccount": "Chưa có tài khoản?",
+      "signUp": "Đăng ký ngay"
+    },
+    "register": {
+      "title": "Tạo Tài Khoản",
+      "subtitle": "Tham gia cộng đồng Cửa Lò Travel",
+      "name": "Họ Tên",
+      "email": "Email",
+      "password": "Mật Khẩu",
+      "confirmPassword": "Xác Nhận Mật Khẩu",
+      "button": "Đăng Ký",
+      "hasAccount": "Đã có tài khoản?",
+      "login": "Đăng nhập"
+    }
+  },
+  "profile": {
+    "title": "Hồ Sơ Cá Nhân",
+    "subtitle": "Quản lý thông tin tài khoản của bạn",
+    "avatar": "Ảnh đại diện",
+    "changeAvatar": "Thay ảnh",
+    "uploadAvatar": "Tải ảnh lên",
+    "uploading": "Đang tải...",
+    "name": "Họ và tên",
+    "email": "Email",
+    "emailNote": "Email dùng để đăng nhập, không thể thay đổi",
+    "phone": "Số điện thoại",
+    "phonePlaceholder": "Nhập số điện thoại",
+    "address": "Địa chỉ",
+    "addressPlaceholder": "Nhập địa chỉ của bạn",
+    "bio": "Giới thiệu bản thân",
+    "bioPlaceholder": "Viết vài dòng giới thiệu...",
+    "save": "Lưu thay đổi",
+    "saving": "Đang lưu...",
+    "saveSuccess": "Cập nhật hồ sơ thành công!",
+    "changePassword": "Đổi mật khẩu",
+    "currentPassword": "Mật khẩu hiện tại",
+    "newPassword": "Mật khẩu mới",
+    "confirmNewPassword": "Xác nhận mật khẩu mới",
+    "passwordMismatch": "Mật khẩu xác nhận không khớp",
+    "updatePassword": "Cập nhật mật khẩu",
+    "updatingPassword": "Đang cập nhật...",
+    "passwordSuccess": "Đổi mật khẩu thành công!",
+    "memberSince": "Thành viên từ",
+    "loginRequired": "Vui lòng đăng nhập để xem hồ sơ"
+  },
+  "hotels": {
+    "title": "Khách Sạn Tại Cửa Lò",
+    "filters": {
+      "title": "Bộ Lọc",
+      "priceRange": "Khoảng Giá",
+      "rating": "Đánh Giá Tối Thiểu",
+      "distance": "Khoảng Cách Tối Đa (km)",
+      "featured": "Chỉ Nổi Bật",
+      "apply": "Áp Dụng",
+      "clear": "Xóa"
+    },
+    "perNight": "mỗi đêm",
+    "fromBeach": "từ biển",
+    "noResults": "Không tìm thấy khách sạn",
+    "tryAdjusting": "Thử điều chỉnh bộ lọc của bạn"
+  },
+  "restaurants": {
+    "title": "Nhà Hàng Tại Cửa Lò",
+    "filters": {
+      "title": "Bộ Lọc",
+      "cuisine": "Loại Món",
+      "all": "Tất Cả",
+      "vietnamese": "Việt Nam",
+      "seafood": "Hải Sản",
+      "asian": "Châu Á",
+      "western": "Phương Tây",
+      "priceRange": "Khoảng Giá",
+      "rating": "Đánh Giá Tối Thiểu",
+      "popular": "Chỉ Phổ Biến",
+      "apply": "Áp Dụng",
+      "clear": "Xóa"
+    },
+    "noResults": "Không tìm thấy nhà hàng",
+    "tryAdjusting": "Thử điều chỉnh bộ lọc của bạn"
+  },
+  "tours": {
+    "title": "Tour & Hoạt Động",
+    "filters": {
+      "title": "Bộ Lọc",
+      "type": "Loại Tour",
+      "all": "Tất Cả",
+      "beach": "Biển",
+      "cultural": "Văn Hóa",
+      "adventure": "Mạo Hiểm",
+      "nature": "Thiên Nhiên",
+      "priceRange": "Khoảng Giá",
+      "rating": "Đánh Giá Tối Thiểu",
+      "popular": "Chỉ Phổ Biến",
+      "apply": "Áp Dụng",
+      "clear": "Xóa"
+    },
+    "duration": "Thời Gian",
+    "groupSize": "Quy Mô Nhóm",
+    "people": "người",
+    "noResults": "Không tìm thấy tour",
+    "tryAdjusting": "Thử điều chỉnh bộ lọc của bạn"
+  },
+  "services": {
+    "title": "Dịch Vụ Cho Thuê",
+    "filters": {
+      "title": "Bộ Lọc",
+      "type": "Loại Dịch Vụ",
+      "all": "Tất Cả",
+      "motorbike": "Xe Máy",
+      "car": "Ô Tô",
+      "bicycle": "Xe Đạp",
+      "equipment": "Thiết Bị",
+      "photographer": "Thợ Ảnh",
+      "priceRange": "Khoảng Giá",
+      "available": "Chỉ Có Sẵn",
+      "apply": "Áp Dụng",
+      "clear": "Xóa"
+    },
+    "perDay": "mỗi ngày",
+    "perHour": "mỗi giờ",
+    "available": "Có Sẵn",
+    "unavailable": "Không Có Sẵn",
+    "noResults": "Không tìm thấy dịch vụ",
+    "tryAdjusting": "Thử điều chỉnh bộ lọc của bạn"
+  },
+  "bookings": {
+    "title": "Đặt Chỗ Của Tôi",
+    "empty": "Bạn chưa có đặt chỗ nào",
+    "emptySub": "Bắt đầu khám phá và đặt trải nghiệm hoàn hảo!",
+    "status": {
+      "pending": "Chờ Xử Lý",
+      "confirmed": "Đã Xác Nhận",
+      "cancelled": "Đã Hủy",
+      "completed": "Hoàn Thành"
+    },
+    "date": "Ngày",
+    "guests": "Số Khách",
+    "totalPrice": "Tổng Giá"
+  },
+  "favorites": {
+    "title": "Yêu Thích Của Tôi",
+    "empty": "Bạn chưa thêm mục yêu thích nào",
+    "emptySub": "Bắt đầu khám phá và lưu những nơi yêu thích!",
+    "hotels": "Khách Sạn",
+    "restaurants": "Nhà Hàng",
+    "tours": "Tour",
+    "services": "Dịch Vụ"
+  },
+  "admin": {
+    "title": "Bảng Điều Khiển Quản Trị",
+    "welcome": "Chào mừng trở lại",
+    "stats": {
+      "users": "Tổng Người Dùng",
+      "hotels": "Tổng Khách Sạn",
+      "restaurants": "Tổng Nhà Hàng",
+      "tours": "Tổng Tour",
+      "services": "Tổng Dịch Vụ",
+      "bookings": "Tổng Đặt Chỗ"
+    },
+    "quickActions": "Thao Tác Nhanh",
+    "actions": {
+      "addHotel": "Thêm Khách Sạn",
+      "addRestaurant": "Thêm Nhà Hàng",
+      "addTour": "Thêm Tour",
+      "addService": "Thêm Dịch Vụ",
+      "manageBookings": "Quản Lý Đặt Chỗ",
+      "manageReviews": "Quản Lý Đánh Giá"
+    },
+    "note": "Lưu ý: Các chức năng quản trị đầy đủ sẽ được triển khai trong bản cập nhật tương lai."
+  },
+  "footer": {
+    "description": "Cổng thông tin du lịch biển Cửa Lò, Nghệ An. Khám phá các khách sạn, nhà hàng và hoạt động tốt nhất cho một trải nghiệm khó quên.",
+    "quickLinks": "Liên Kết Nhanh",
+    "support": "Hỗ Trợ",
+    "contact": "Liên Hệ",
+    "contactInfo": {
+      "address": "Bãi Biển Cửa Lò, Nghệ An, Việt Nam",
+      "phone": "+84 123 456 789",
+      "email": "info@cualotravel.com"
+    },
+    "follow": "Theo Dõi Chúng Tôi",
+    "rights": "Bản quyền thuộc về."
+  },
+  "common": {
+    "loading": "Đang tải...",
+    "error": "Đã có lỗi xảy ra",
+    "backHome": "Về Trang Chủ",
+    "bookNow": "Đặt Ngay",
+    "learnMore": "Tìm Hiểu Thêm",
+    "viewDetails": "Xem Chi Tiết",
+    "featured": "Nổi Bật",
+    "popular": "Phổ Biến",
+    "search": "Tìm Kiếm",
+    "clear": "Xóa",
+    "apply": "Áp Dụng",
+    "cancel": "Hủy",
+    "save": "Lưu",
+    "delete": "Xóa",
+    "edit": "Sửa"
+  }
+}
