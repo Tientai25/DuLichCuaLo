@@ -129,7 +129,27 @@
       "clear": "Clear"
     },
     "noResults": "No restaurants found",
-    "tryAdjusting": "Try adjusting your filters"
+    "tryAdjusting": "Try adjusting your filters",
+    "filters": {
+      "title": "Filters",
+      "cuisine": "Cuisine",
+      "all": "All",
+      "vietnamese": "Vietnamese",
+      "seafood": "Seafood",
+      "asian": "Asian",
+      "western": "Western",
+      "international": "International",
+      "priceRange": "Price Range",
+      "anyPrice": "Any",
+      "priceBudget": "$ - Budget",
+      "priceModerate": "$$ - Moderate",
+      "priceUpscale": "$$$ - Upscale",
+      "priceFineDining": "$$$$ - Fine Dining",
+      "rating": "Min Rating",
+      "popular": "Popular Only",
+      "apply": "Apply Filters",
+      "clear": "Clear"
+    }
   },
   "tours": {
     "title": "Tours & Activities",
@@ -151,7 +171,27 @@
     "groupSize": "Group Size",
     "people": "people",
     "noResults": "No tours found",
-    "tryAdjusting": "Try adjusting your filters"
+    "tryAdjusting": "Try adjusting your filters",
+    "filters": {
+      "title": "Filters",
+      "type": "Tour Type",
+      "all": "All",
+      "allTypes": "All Types",
+      "beach": "Beach",
+      "cultural": "Cultural",
+      "adventure": "Adventure",
+      "nature": "Nature",
+      "island": "Island Tours",
+      "fishing": "Fishing",
+      "sightseeing": "Sightseeing",
+      "food": "Food Tours",
+      "priceRange": "Price Range",
+      "rating": "Min Rating",
+      "popular": "Popular Only",
+      "popularOnly": "Popular only",
+      "apply": "Apply Filters",
+      "clear": "Clear"
+    }
   },
   "services": {
     "title": "Rental Services",
@@ -174,12 +214,35 @@
     "available": "Available",
     "unavailable": "Unavailable",
     "noResults": "No services found",
-    "tryAdjusting": "Try adjusting your filters"
+    "tryAdjusting": "Try adjusting your filters",
+    "filters": {
+      "title": "Filters",
+      "type": "Service Type",
+      "all": "All",
+      "allTypes": "All Types",
+      "motorbike": "Motorbike",
+      "car": "Car",
+      "electricCar": "Electric Car",
+      "bicycle": "Bicycle",
+      "equipment": "Equipment",
+      "photographer": "Photographer",
+      "other": "Other",
+      "priceRange": "Price Range",
+      "available": "Available Only",
+      "availableOnly": "Available only",
+      "apply": "Apply Filters",
+      "clear": "Clear"
+    }
   },
   "bookings": {
     "title": "My Bookings",
     "empty": "You don't have any bookings yet",
     "emptySub": "Start exploring and book your perfect experience!",
+    "loginRequired": "Please login to view your bookings",
+    "bookingDate": "Booking Date",
+    "checkIn": "Check In",
+    "cancelBooking": "Cancel Booking",
+    "viewDetail": "View Detail",
     "status": {
       "pending": "Pending",
       "confirmed": "Confirmed",
@@ -194,6 +257,7 @@
     "title": "My Favorites",
     "empty": "You haven't added any favorites yet",
     "emptySub": "Start exploring and save your favorite places!",
+    "loginRequired": "Please login to view your favorites",
     "hotels": "Hotels",
     "restaurants": "Restaurants",
     "tours": "Tours",
@@ -249,6 +313,15 @@
     "cancel": "Cancel",
     "save": "Save",
     "delete": "Delete",
-    "edit": "Edit"
+    "edit": "Edit",
+    "any": "Any",
+    "allTypes": "All Types",
+    "stars3plus": "3+ Stars",
+    "stars4plus": "4+ Stars",
+    "stars45plus": "4.5+ Stars",
+    "popularOnly": "Popular only",
+    "availableOnly": "Available only",
+    "minPrice": "Min Price",
+    "maxPrice": "Max Price"
   }
 }

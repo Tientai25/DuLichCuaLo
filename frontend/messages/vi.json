@@ -129,7 +129,27 @@
       "clear": "Xóa"
     },
     "noResults": "Không tìm thấy nhà hàng",
-    "tryAdjusting": "Thử điều chỉnh bộ lọc của bạn"
+    "tryAdjusting": "Thử điều chỉnh bộ lọc của bạn",
+    "filters": {
+      "title": "Bộ Lọc",
+      "cuisine": "Loại Món",
+      "all": "Tất Cả",
+      "vietnamese": "Việt Nam",
+      "seafood": "Hải Sản",
+      "asian": "Châu Á",
+      "western": "Phương Tây",
+      "international": "Quốc Tế",
+      "priceRange": "Khoảng Giá",
+      "anyPrice": "Tất Cả",
+      "priceBudget": "$ - Bình dân",
+      "priceModerate": "$$ - Tầm trung",
+      "priceUpscale": "$$$ - Cao cấp",
+      "priceFineDining": "$$$$ - Sang trọng",
+      "rating": "Đánh Giá Tối Thiểu",
+      "popular": "Chỉ Phổ Biến",
+      "apply": "Áp Dụng",
+      "clear": "Xóa"
+    }
   },
   "tours": {
     "title": "Tour & Hoạt Động",
@@ -151,7 +171,27 @@
     "groupSize": "Quy Mô Nhóm",
     "people": "người",
     "noResults": "Không tìm thấy tour",
-    "tryAdjusting": "Thử điều chỉnh bộ lọc của bạn"
+    "tryAdjusting": "Thử điều chỉnh bộ lọc của bạn",
+    "filters": {
+      "title": "Bộ Lọc",
+      "type": "Loại Tour",
+      "all": "Tất Cả",
+      "allTypes": "Tất cả loại",
+      "beach": "Biển",
+      "cultural": "Văn Hóa",
+      "adventure": "Mạo Hiểm",
+      "nature": "Thiên Nhiên",
+      "island": "Tour Đảo",
+      "fishing": "Câu Cá",
+      "sightseeing": "Tham Quan",
+      "food": "Tour Ẩm Thực",
+      "priceRange": "Khoảng Giá",
+      "rating": "Đánh Giá Tối Thiểu",
+      "popular": "Chỉ Phổ Biến",
+      "popularOnly": "Chỉ phổ biến",
+      "apply": "Áp Dụng",
+      "clear": "Xóa"
+    }
   },
   "services": {
     "title": "Dịch Vụ Cho Thuê",
@@ -174,12 +214,35 @@
     "available": "Có Sẵn",
     "unavailable": "Không Có Sẵn",
     "noResults": "Không tìm thấy dịch vụ",
-    "tryAdjusting": "Thử điều chỉnh bộ lọc của bạn"
+    "tryAdjusting": "Thử điều chỉnh bộ lọc của bạn",
+    "filters": {
+      "title": "Bộ Lọc",
+      "type": "Loại Dịch Vụ",
+      "all": "Tất Cả",
+      "allTypes": "Tất cả loại",
+      "motorbike": "Xe Máy",
+      "car": "Ô Tô",
+      "electricCar": "Xe Điện",
+      "bicycle": "Xe Đạp",
+      "equipment": "Thiết Bị",
+      "photographer": "Thợ Ảnh",
+      "other": "Khác",
+      "priceRange": "Khoảng Giá",
+      "available": "Chỉ Có Sẵn",
+      "availableOnly": "Chỉ có sẵn",
+      "apply": "Áp Dụng",
+      "clear": "Xóa"
+    }
   },
   "bookings": {
     "title": "Đặt Chỗ Của Tôi",
     "empty": "Bạn chưa có đặt chỗ nào",
     "emptySub": "Bắt đầu khám phá và đặt trải nghiệm hoàn hảo!",
+    "loginRequired": "Vui lòng đăng nhập để xem đặt chỗ",
+    "bookingDate": "Ngày đặt",
+    "checkIn": "Nhận phòng",
+    "cancelBooking": "Hủy đặt phòng",
+    "viewDetail": "Xem chi tiết",
     "status": {
       "pending": "Chờ Xử Lý",
       "confirmed": "Đã Xác Nhận",
@@ -194,6 +257,7 @@
     "title": "Yêu Thích Của Tôi",
     "empty": "Bạn chưa thêm mục yêu thích nào",
     "emptySub": "Bắt đầu khám phá và lưu những nơi yêu thích!",
+    "loginRequired": "Vui lòng đăng nhập để xem yêu thích",
     "hotels": "Khách Sạn",
     "restaurants": "Nhà Hàng",
     "tours": "Tour",
@@ -249,6 +313,15 @@
     "cancel": "Hủy",
     "save": "Lưu",
     "delete": "Xóa",
-    "edit": "Sửa"
+    "edit": "Sửa",
+    "any": "Tất cả",
+    "allTypes": "Tất cả loại",
+    "stars3plus": "3+ Sao",
+    "stars4plus": "4+ Sao",
+    "stars45plus": "4.5+ Sao",
+    "popularOnly": "Chỉ phổ biến",
+    "availableOnly": "Chỉ có sẵn",
+    "minPrice": "Giá tối thiểu",
+    "maxPrice": "Giá tối đa"
   }
 }

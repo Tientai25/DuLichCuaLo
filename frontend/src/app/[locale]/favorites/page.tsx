@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import { useTranslations } from 'next-intl';
 import { useAuth } from '@/context/AuthContext';
 import { usersAPI, hotelsAPI, restaurantsAPI, toursAPI, servicesAPI } from '@/lib/api';
 import HotelCard from '@/components/cards/HotelCard';
@@ -10,6 +11,8 @@ import ServiceCard from '@/components/cards/ServiceCard';
 import { FaHeart } from 'react-icons/fa';
 
 export default function FavoritesPage() {
+  const t = useTranslations('favorites');
+  const tc = useTranslations('common');
   const { user } = useAuth();
   const [favorites, setFavorites] = useState<any[]>([]);
   const [loading, setLoading] = useState(true);
@@ -63,7 +66,7 @@ export default function FavoritesPage() {
     return (
       <div className="container mx-auto px-4 py-12 text-center">
         <FaHeart className="text-6xl text-gray-300 mx-auto mb-4" />
-        <p className="text-xl">Please login to view your favorites</p>
+        <p className="text-xl">{t('loginRequired')}</p>
       </div>
     );
   }
@@ -71,7 +74,7 @@ export default function FavoritesPage() {
   if (loading) {
     return (
       <div className="container mx-auto px-4 py-12 text-center">
-        <p>Loading...</p>
+        <p>{tc('loading')}</p>
       </div>
     );
   }
@@ -86,20 +89,20 @@ export default function FavoritesPage() {
     <div className="container mx-auto px-4 py-12">
       <h1 className="text-4xl font-bold mb-8 flex items-center">
         <FaHeart className="text-red-500 mr-3" />
-        My Favorites
+        {t('title')}
       </h1>
 
       {favorites.length === 0 ? (
         <div className="card p-12 text-center">
           <FaHeart className="text-6xl text-gray-300 mx-auto mb-4" />
-          <p className="text-gray-600 text-lg">You haven&apos;t added any favorites yet</p>
-          <p className="text-gray-500 mt-2">Start exploring and save your favorite places!</p>
+          <p className="text-gray-600 text-lg">{t('empty')}</p>
+          <p className="text-gray-500 mt-2">{t('emptySub')}</p>
         </div>
       ) : (
         <div className="space-y-12">
           {hotels.length > 0 && (
             <div>
-              <h2 className="text-2xl font-bold mb-6">Hotels ({hotels.length})</h2>
+              <h2 className="text-2xl font-bold mb-6">{t('hotels')} ({hotels.length})</h2>
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {hotels.map((fav) => (
                   <HotelCard key={fav.itemId} hotel={fav.details} />
@@ -110,7 +113,7 @@ export default function FavoritesPage() {
 
           {restaurants.length > 0 && (
             <div>
-              <h2 className="text-2xl font-bold mb-6">Restaurants ({restaurants.length})</h2>
+              <h2 className="text-2xl font-bold mb-6">{t('restaurants')} ({restaurants.length})</h2>
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {restaurants.map((fav) => (
                   <RestaurantCard key={fav.itemId} restaurant={fav.details} />
@@ -121,7 +124,7 @@ export default function FavoritesPage() {
 
           {tours.length > 0 && (
             <div>
-              <h2 className="text-2xl font-bold mb-6">Tours ({tours.length})</h2>
+              <h2 className="text-2xl font-bold mb-6">{t('tours')} ({tours.length})</h2>
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {tours.map((fav) => (
                   <TourCard key={fav.itemId} tour={fav.details} />
@@ -132,7 +135,7 @@ export default function FavoritesPage() {
 
           {services.length > 0 && (
             <div>
-              <h2 className="text-2xl font-bold mb-6">Services ({services.length})</h2>
+              <h2 className="text-2xl font-bold mb-6">{t('services')} ({services.length})</h2>
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {services.map((fav) => (
                   <ServiceCard key={fav.itemId} service={fav.details} />
